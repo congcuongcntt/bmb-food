@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu Bánh Mì Bistro</title>
+<meta name="description" content="Thực đơn Bánh Mì Bistro: bánh mì, bún, cơm, khai vị và đồ uống.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Gothic&family=Barlow+Semi+Condensed:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#ff1616;--ink:#111;--grey:#d9d9d9;--muted:#555}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.4 "Barlow Semi Condensed",system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 16px 56px}
+h1{font:400 clamp(56px,10vw,96px)/.95 "Bebas Neue","League Gothic",Impact,sans-serif;color:var(--red);margin:0}
+.sub{font:400 clamp(22px,4vw,32px)/1 "Bebas Neue","League Gothic",Impact,sans-serif;margin:6px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+a.card{display:block;color:inherit;text-decoration:none;background:#f4f4f4;border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.12);outline:none}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.card div{padding:16px 18px 20px}
+.card b{display:block;font:400 34px/1 "Bebas Neue","League Gothic",Impact,sans-serif}
+.card b span{color:var(--red)}
+.card p{margin:6px 0 0;color:var(--muted)}
+footer{margin-top:36px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Bánh Mì Bistro</h1>
+  <div class="sub">Vietnamese Eatery · Menu</div>
+  <div class="grid">
+    <a class="card" href="menu/">
+      <img src="menu/images/hero-photo.webp" alt="Bánh mì">
+      <div><b>Menu <span>tra cứu</span></b><p>Tìm món, lọc theo mục, xem ảnh lớn. Hợp cho điện thoại.</p></div>
+    </a>
+    <a class="card" href="print/">
+      <img src="print/images/rice-plate-lg.webp" alt="Cơm dĩa">
+      <div><b>Menu <span>bản in</span></b><p>Giống bố cục thực đơn in 3 trang của quán.</p></div>
+    </a>
+  </div>
+  <footer>Giá tính bằng USD, chưa gồm thuế.</footer>
+</main>
+</body>
+</html>

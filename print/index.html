@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BMB Menu (bản in)</title></head><body>
+<title>Menu Bánh Mì Bistro (bản in)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Thực đơn Bánh Mì Bistro, thiết kế theo bản in 2024.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=League+Gothic&family=Barlow+Semi+Condensed:ital,wght@0,400;0,700;1,400&family=Archivo:wdth,wght@125,400;125,800&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday shop menu board, a faithful web copy of the printed 2024 menu
+   IDEA the three 16:9 print boards, positioned from the PDF's own coordinates
+   PICTURE the print's photos in place: sandwich cut-out, bún and rice rings, drinks photo
+   COLOUR white, ink #111, red #ff1616, grey #d9d9d9, brown #9b6a3a
+   TYPE Bebas Neue (+League Gothic for Vietnamese glyphs), Barlow Semi Condensed, Archivo Expanded, script
+   LAYOUT desktop: fixed 1440x810 stage zoomed to fit; phone (<900px): one readable column */
+:root{color-scheme:light;--ink:#111;--red:#ff1616;--grey:#d9d9d9;--brown:#9b6a3a;--green:#7e9a2c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:20px/1.3 "Barlow Semi Condensed",Barlow,sans-serif;overflow-x:clip}
+h1,h2,b,.nm,.choose,.dli b{font-family:"Bebas Neue","League Gothic",Oswald,Impact,sans-serif;font-weight:400;margin:0}
+.nm,.dli b,.opt b{letter-spacing:.025em}
+.vi{color:var(--brown);font:700 20px/1 "Barlow Semi Condensed",sans-serif;white-space:nowrap}
+.caps,.tag p,.pcs,.adl,.addbox ul,.note{font-family:Archivo,Montserrat,sans-serif;font-stretch:125%;font-weight:400;text-transform:uppercase;font-size:15px;line-height:19.5px;margin:0}
+.script{font:400 63px/1 "Mrs Saint Delafield",cursive;color:var(--red);white-space:nowrap}
+em{font-style:normal;color:var(--red)}
+.disc{border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;text-align:center;width:var(--d);height:var(--d);font:800 var(--fs,50px)/1 Archivo,Montserrat,sans-serif;font-stretch:125%;z-index:4}
+.disc sup{font-size:.62em;vertical-align:.5em;line-height:0}
+.disc sup.c{font-size:.4em;vertical-align:.95em;margin-left:2px}
+.disc small{display:block;font:400 16px/1 Archivo,sans-serif;font-stretch:125%;margin-top:4px}
+.disc.blk{background:#111}
+.boba small{font-size:12px;line-height:12px;margin:0 0 2px}
+.band,.panel,.dband{background:var(--grey)}
+.dband{clip-path:polygon(0 0,100% 0,calc(100% - 26px) 100%,0 100%)}
+.ring{border-radius:50%;background:var(--red);padding:8px;width:var(--d);height:var(--d);z-index:2}
+.ring .in{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden}
+.ring img{position:absolute;height:auto;max-width:none;display:block}
+.mring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.mban img{width:100%;height:100%;object-fit:cover;display:block}
+.veg{display:inline-block;background:var(--green);color:#fff;font-size:10px;line-height:1;padding:2px 9px;border-radius:9px;margin-left:12px;vertical-align:1px}
+.choose{color:var(--red);font-size:30px;line-height:30px}
+.choose u{text-decoration-thickness:2px;text-underline-offset:3px}
+.opt{border-bottom:2px solid #111;padding-bottom:3px;display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+.opt b{font-size:25px;line-height:25px}
+.opt b i,.note i{color:var(--red);font-style:normal}
+.opt .vi{font-size:15px}
+.adl{list-style:none;padding:0;color:var(--red);line-height:15px}
+.note{font-size:10px;font-weight:800;font-style:italic;text-decoration:underline;line-height:1}
+.note i{font:400 25px/0 "Bebas Neue",sans-serif;text-decoration:none;vertical-align:-6px;margin-right:4px}
+.nm{font-size:35px;line-height:32px}
+.nm .vi{margin-left:9px}
+.dli b{font-size:30px;line-height:30px}
+.dli .vi{margin-left:8px}
+.sec{font-size:60px;line-height:60px;white-space:nowrap}
+footer{text-align:center;padding:20px 16px 30px;font-size:14px;color:#666}
+
+/* ---------- desktop: PDF coordinates ---------- */
+@media(min-width:900px){
+.board{overflow:hidden;border-bottom:10px solid #f0f0f0}
+.stage{position:relative;width:1440px;height:810px;margin:0 auto;overflow:hidden}
+.a{position:absolute;left:var(--x);top:var(--y);width:var(--w,auto)}
+.disc.a,.ring.a{width:var(--d)}
+.stage>.script.a,.bunwrap>.script.a,.ricewrap>.script.a{font-size:44px;margin-top:6px}
+.m{display:none!important}
+br.d{display:inline}
+.hero{position:absolute;left:981.3px;top:-212px;width:553px;transform-origin:0 0;transform:rotate(114.6deg) scaleY(-1);z-index:3;pointer-events:none}
+.b1t{height:200px}
+.b1t .logo{position:absolute;left:0;top:36px;width:126px}
+.b1t>div{position:absolute;left:142px;top:33px}
+.b1t h1{font-size:125px;line-height:125px;color:var(--red);white-space:nowrap}
+.b1t h2{font-size:40px;line-height:40px;margin:-15px 0 0 11px;white-space:nowrap}
+.tag{border-top:3px solid #111;border-bottom:3px solid #111;padding:19px 0 10px 8px;z-index:1}
+.bmi .circ{position:absolute;left:var(--l);top:var(--t);width:116px;height:116px;border-radius:50%;background:var(--red);padding:3px}
+.bmi .circ .ci{position:absolute;inset:3px;border-radius:50%;overflow:hidden}
+.pl{position:absolute;left:var(--l);top:var(--t);width:var(--iw);height:auto;max-width:none}
+.fr,.sp,.cimg,.cph{position:absolute;overflow:hidden}
+.side .fr{position:absolute}
+.bmi .circ i{position:absolute;left:-22px;top:6px;width:44px;height:44px;border-radius:50%;background:var(--red);border:2px solid #fff;color:#fff;display:grid;place-content:center;font:italic 800 26px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:-1px}
+.bmi .l1{display:flex;align-items:baseline;white-space:nowrap}
+.bmi .pr{font-size:35px;margin-left:10px}
+.bmi .gap8{width:225px}
+.bmi .gap8 .pr{margin-left:auto}
+.bmi p{margin:2px 0 0;font-size:20px;line-height:19.5px}
+.bmi:has(.gap8) p{margin-top:9px}
+.addbox{background:var(--red);color:#fff}
+.addbox .script{position:absolute;left:20px;top:30px;color:#fff;font-size:58px}
+.addbox ul{position:absolute;left:210px;top:12px;list-style:none;padding:0;line-height:19px}
+.addbox small{display:block;font-size:10px;line-height:12px;margin-left:13px}
+.side .fr{left:-172px;top:var(--t);width:158px;height:126px}
+.side .nm{line-height:35px}
+.side .pcs{margin-top:-1px;line-height:16px}
+.side p{margin:0;font-size:20px;line-height:19.5px}
+.caps.r{text-align:right}
+.sp{overflow:hidden}
+.sp,.cimg{position:absolute}
+.sal .nm{line-height:35px}
+.sal p{margin:calc(var(--dy) - 35px) 0 0;font-size:20px;line-height:20px;white-space:nowrap}
+.curry{background:var(--red);color:#fff}
+.curry h2{position:absolute;left:22px;top:13px;font-size:60px;line-height:60px;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.curry .caps{position:absolute;left:9px;top:87px;width:300px;text-align:center}
+.curry .cp{position:absolute;left:14px;top:176px;width:270px;display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;text-align:center}
+.curry .cp b{display:block;font-size:30px;line-height:30px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.curry .cp small{display:block;font:400 15px/1 Archivo,sans-serif;font-stretch:125%;margin:10px 0 9px}
+.curry .script{color:#fff;font-size:44px;transform:rotate(-8deg)}
+.curry .cimg{left:318px;top:17px;width:158px;height:261px;background:#fff}
+.coffee{background:var(--grey);text-align:right;padding-right:21px}
+.coffee .cph{left:92px;top:-135px;width:164px;height:164px;border-radius:50%;border:3px solid #fff}
+.coffee h2{position:absolute;right:21px;top:40px;font-size:50px;line-height:42px}
+.coffee .vi{position:absolute;right:21px;top:127px}
+.coffee .caps{position:absolute;right:21px;top:159px}
+.dphoto{position:absolute;left:934px;top:0;width:678px;height:1011px;clip-path:polygon(416px 0,100% 0,100% 100%,204px 100%);z-index:0}
+.dphoto img{width:100%;height:100%;object-fit:cover}
+.dphoto .arrow{position:absolute;left:365px;top:500px;width:100px;height:104px}
+.dli{white-space:nowrap}
+}
+
+/* ---------- phone ---------- */
+@media(max-width:899.98px){
+.d{display:none!important}
+.pl,.circ img{width:100%;height:100%;object-fit:cover;display:block}
+.bmi .circ .ci{width:100%;height:100%;border-radius:50%;overflow:hidden}
+.stage{padding:0 max(16px,env(safe-area-inset-left,0px)) 28px}
+.board{border-bottom:10px solid #f0f0f0}
+.a{position:relative}
+.mban{height:300px;margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));-webkit-mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 75%,transparent);mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 75%,transparent)}
+.b1t{display:flex;gap:12px;align-items:center;margin-top:-70px;position:relative}
+.b1t .logo{width:72px}
+.b1t h1{font-size:76px;line-height:70px;color:var(--red)}
+.b1t h2{font-size:26px;line-height:26px}
+.tag{border-top:3px solid #111;border-bottom:3px solid #111;padding:10px 0;margin:16px 0 20px}
+.tag p{font-size:13px;line-height:18px}
+.bmi{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;margin-bottom:18px;align-items:start}
+.bmi .circ{position:relative;width:96px;height:96px;border-radius:50%;background:var(--red);padding:3px}
+.bmi .circ img{border-radius:50%}
+.bmi .circ i{position:absolute;left:-6px;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--red);border:2px solid #fff;color:#fff;display:grid;place-content:center;font:italic 800 18px/1 Archivo,sans-serif}
+.bmi .l1{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px}
+.bmi .nm{font-size:30px;line-height:30px}
+.bmi .nm .vi{margin-left:0;font-size:17px}
+.bmi .pr{font-size:30px}
+.bmi p{margin:4px 0 0;font-size:17px;line-height:1.3}
+.addbox,.curry,.coffee{height:auto!important}
+.addbox{background:var(--red);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.addbox .script{color:#fff;font-size:54px}
+.addbox ul{list-style:none;padding:0;font-size:13px;line-height:18px}
+.addbox small{display:block;font-size:10px}
+.sec{font-size:44px;line-height:46px;white-space:normal;background:var(--grey);margin:24px calc(-1*max(16px,env(safe-area-inset-left,0px))) 12px;padding:10px max(16px,env(safe-area-inset-left,0px))}
+.disc{--d:76px!important;--fs:32px!important;display:inline-grid;margin:4px 6px 4px 0;vertical-align:middle}
+.disc small{font-size:12px;margin-top:2px}
+.side{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;margin:12px 0}
+.side .fr{height:96px;overflow:hidden}
+.side .nm{font-size:28px;line-height:28px}
+.side .nm .vi{font-size:16px;margin-left:6px}
+.pcs{font-size:12px;line-height:18px}
+.veg{margin-left:6px}
+.side p,.sal p{margin:2px 0 0;font-size:17px;line-height:1.3}
+.panel{display:none}
+.bunwrap,.ricewrap{background:var(--grey);margin:24px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding:16px max(16px,env(safe-area-inset-left,0px)) 20px}
+.bunwrap .sec,.ricewrap .sec{margin:0 0 10px;padding:0;background:none}
+.mring{height:210px;margin:-16px calc(-1*max(16px,env(safe-area-inset-left,0px))) -30px;-webkit-mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 75%,transparent);mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 75%,transparent)}
+.mring img{border-radius:0!important}
+.bunwrap .sec,.ricewrap .sec{position:relative}
+.caps{font-size:13px;line-height:18px}
+.choose{font-size:24px;line-height:28px;margin:14px 0 6px}
+.opts{display:grid;gap:4px}
+.opt b{font-size:22px}
+.script{font-size:50px;margin-top:10px}
+.adl{font-size:13px;line-height:17px}
+.note{margin-top:12px}
+.salpics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:20px}
+.sp{height:84px;overflow:hidden}
+.sal{margin:12px 0}
+.sal .nm{font-size:28px;line-height:28px}
+.sal .nm .vi{font-size:16px;margin-left:6px}
+.curry{background:var(--red);color:#fff;margin:24px 0 0;padding:18px;display:grid;gap:12px}
+.curry h2{font-size:48px;line-height:50px;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.curry .caps{text-align:center}
+.curry .cp{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;text-align:center}
+.curry .cp b{display:block;font-size:28px;line-height:30px;text-decoration:underline}
+.curry .cp small{display:block;font:400 13px/1 Archivo,sans-serif;margin:6px 0}
+.curry .script{color:#fff;font-size:40px;margin:0}
+.curry .cimg{height:220px;overflow:hidden}
+.coffee{background:var(--grey);margin:40px 0 0;padding:16px 18px 20px;text-align:right}
+.coffee .cph{width:140px;height:140px;border-radius:50%;overflow:hidden;margin:-60px auto 10px;border:3px solid #fff}
+.coffee h2{font-size:40px;line-height:40px}
+.coffee .vi{display:block;margin:6px 0 8px}
+.drinks{margin-top:8px}
+.dband{display:none}
+.drinks .sec{clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);margin-right:0}
+.dli{margin:4px 0}
+.dli b{font-size:24px;line-height:26px}
+.dli .vi{font-size:16px}
+.dlist.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dprices{display:flex;gap:8px;margin-top:18px;align-items:center}
+.boba small{font-size:10px;line-height:10px}
+}
+
+</style>
+
+<section class="board b1" id="banh-mi"><div class="stage">
+  <div class="m mban"><img src="images/hero-photo.webp" alt=""></div>
+  <div class="band a d" style="--x:-86px;--y:24px;--w:1256px;height:202px"></div>
+  <img class="d hero" src="images/hero-banhmi-pdf.webp" alt="" aria-hidden="true">
+  <div class="b1t a" style="--x:40px;--y:24px">
+    <img class="logo" src="images/logo-icon.webp" alt="Bánh Mì Bistro">
+    <div><h1>BÁNH MÌ</h1><h2>VIETNAMESE SANDWICHES</h2></div>
+  </div>
+  <div class="tag a" style="--x:537px;--y:67px;--w:384px"><p>SERVED ON A FRESH BAGUETTE <br class="d">WITH OUR HOMEMADE MAYO, <br class="d">PICKLED CARROTS &amp; DAIKON RADISH, <br class="d">CILANTRO, CUCUMBER &amp; JALAPEÑO</p></div>
+  <div class="list1"><div class="bmi a" style="--x:206px;--y:279px"><div class="circ" style="--l:-139px;--t:-5px"><div class="ci"><img class="pl" src="images/classic-lg.webp" alt="CLASSIC " loading="lazy" style="--l:-1.0px;--t:-9.0px;--iw:111.3px"></div><i>1</i></div><div class="tx"><div class="nm l1"><span>CLASSIC</span><span class="vi">thịt nguội</span><b class="pr">$8</b></div><p>the traditional <i>bánh mì</i> with <br class="d">Vietnamese ham &amp; bologna <br class="d">and our homemade pâté</p></div></div><div class="bmi a" style="--x:206px;--y:406px"><div class="circ" style="--l:-139px;--t:-6px"><div class="ci"><img class="pl" src="images/bmb-special-lg.webp" alt="BMB SPECIAL" loading="lazy" style="--l:-2.0px;--t:-10.0px;--iw:160.5px"></div><i>2</i></div><div class="tx"><div class="nm l1"><span>BMB</span><span class="vi">trứng thịt pâté</span><b class="pr">$10</b></div><div class="nm">SPECIAL</div><p>our signature bánh mì: grilled pork, <br class="d">fried eggs &amp; our homemade pâté</p></div></div><div class="bmi a" style="--x:206px;--y:532px"><div class="circ" style="--l:-139px;--t:9px"><div class="ci"><img class="pl" src="images/grilled-pork-lg.webp" alt="GRILLED PORK" loading="lazy" style="--l:-230.0px;--t:-204.0px;--iw:341.3px"></div><i>3</i></div><div class="tx"><div class="nm l1"><span>GRILLED</span><span class="vi">thịt nướng</span><b class="pr">$8</b></div><div class="nm">PORK</div><p>grilled pork</p></div></div><div class="bmi a" style="--x:206px;--y:657px"><div class="circ" style="--l:-139px;--t:-5px"><div class="ci"><img class="pl" src="images/grilled-chicken-lg.webp" alt="GRILLED CHICKEN" loading="lazy" style="--l:-27.0px;--t:-60.0px;--iw:151.8px"></div><i>4</i></div><div class="tx"><div class="nm l1"><span>GRILLED</span><span class="vi">gà nướng</span><b class="pr">$9</b></div><div class="nm">CHICKEN</div><p>grilled chicken</p></div></div><div class="bmi a" style="--x:648px;--y:279px"><div class="circ" style="--l:-136px;--t:-5px"><div class="ci"><img class="pl" src="images/bbq-pork-lg.webp" alt="BBQ PORK " loading="lazy" style="--l:0.0px;--t:-33.0px;--iw:111.3px"></div><i>5</i></div><div class="tx"><div class="nm l1"><span>BBQ PORK</span><span class="vi">xá xíu</span><b class="pr">$8</b></div><p>Hong Kong-styled BBQ pork</p></div></div><div class="bmi a" style="--x:648px;--y:406px"><div class="circ" style="--l:-136px;--t:-6px"><div class="ci"><img class="pl" src="images/meatball-lg.webp" alt="MEATBALL " loading="lazy" style="--l:-25.0px;--t:-37.0px;--iw:149.0px"></div><i>6</i></div><div class="tx"><div class="nm l1"><span>MEATBALL</span><span class="vi">xíu mại</span><b class="pr">$8</b></div><p>Vietnamese pork meatballs <br class="d">simmered in tomato sauce</p></div></div><div class="bmi a" style="--x:648px;--y:532px"><div class="circ" style="--l:-136px;--t:-6px"><div class="ci"><img class="pl" src="images/shaken-beef-lg.webp" alt="SHAKEN BEEF " loading="lazy" style="--l:-8.0px;--t:-7.0px;--iw:119.0px"></div><i>7</i></div><div class="tx"><div class="nm l1"><span>SHAKEN BEEF</span><span class="vi">bò lúc lắc</span><b class="pr">$11</b></div><p>cubed ribeye steak, bell peppers, <br class="d">onions, Asian cole slaw <br class="d">&amp; soy-sesame dressing</p></div></div><div class="bmi a" style="--x:648px;--y:657px"><div class="circ" style="--l:-136px;--t:-5px"><div class="ci"><img class="pl" src="images/pulled-pork-lg.webp" alt="PULLED PORK " loading="lazy" style="--l:0.0px;--t:-16.0px;--iw:111.3px"></div><i>8</i></div><div class="tx"><div class="nm l1"><span>PULLED PORK</span><span class="vi">thịt heo rục</span><b class="pr">$8</b></div><p>slow-cooked pork marinated <br class="d">with black pepper, garlic <br class="d">&amp; soy sauce</p></div></div><div class="bmi a" style="--x:1131px;--y:284px"><div class="circ" style="--l:-131px;--t:-8px"><div class="ci"><img class="pl" src="images/pork-roll-lg.webp" alt="PORK ROLL " loading="lazy" style="--l:-1.0px;--t:-19.0px;--iw:111.3px"></div><i>9</i></div><div class="tx"><div class="nm l1"><span>PORK ROLL</span><span class="vi">chả lụa</span><b class="pr">$8</b></div><p>Vietnamese bologna <br class="d">&amp; our homemade pâté</p></div></div><div class="bmi a" style="--x:1131px;--y:410px"><div class="circ" style="--l:-131px;--t:-8px"><div class="ci"><img class="pl" src="images/veggie-lg.webp" alt="VEGGIE " loading="lazy" style="--l:-1.0px;--t:-60.0px;--iw:116.4px"></div><i>10</i></div><div class="tx"><div class="nm l1"><span>VEGGIE</span><span class="vi">chay</span><b class="pr">$8</b></div><p>lightly-fried <br class="d">&amp; marinated tofu</p></div></div><div class="bmi a" style="--x:1131px;--y:529px"><div class="circ" style="--l:-131px;--t:-1px"><div class="ci"><img class="pl" src="images/cheeseburger-lg.webp" alt="CHEESEBURGER BÁNH MÌ" loading="lazy" style="--l:-14.0px;--t:-17.0px;--iw:124.2px"></div><i>11</i></div><div class="tx"><div class="nm l1 gap8"><span>CHEESEBURGER</span><b class="pr">$9</b></div><div class="nm">BÁNH MÌ</div><p>ground beef, sautéed onions, <br class="d">American cheese &amp; ketchup</p></div></div></div>
+  <div class="addbox a" style="--x:985px;--y:664px;--w:422px;height:127px">
+    <div class="script">Add-ons</div>
+    <ul><li>- CHEESE $1</li><li>- AVOCADO $2</li><li>- FRIED EGGS (x2) $3</li><li>- CHIPS $1</li><li>- SOFT DRINK $2<small>(FREE REFILLS)</small></li></ul>
+  </div>
+</div></section>
+
+<section class="board b2"><div class="stage">
+  <div class="band a d" style="--x:-27px;--y:24px;--w:552px;height:72px"></div>
+  <h2 class="a sec" style="--x:29px;--y:36px">SMALL SIDES <em>KHAI VỊ</em></h2>
+  <div class="disc a " style="--x:459px;--y:19px;--d:115px;--fs:50px"><span><sup>$</sup>6</span></div>
+  <div class="sides"><div class="side a" style="--x:201px;--y:116px;--w:440px"><div class="fr" style="--t:1px"><img class="pl" src="images/egg-rolls-lg.webp" alt="PORK EGG ROLLS" loading="lazy" style="--l:0.0px;--t:-52.0px;--iw:200.2px"></div><div class="tx"><div class="nm"><span>PORK EGG ROLLS</span><span class="vi">chả giò</span></div><div class="pcs">(3 PIECES)<span class="veg">VEGGIE OPTION AVAILABLE</span></div><p>deep-fried &amp; served with <br class="d">fresh vegetables &amp; fish sauce</p></div></div><div class="side a" style="--x:201px;--y:257px;--w:440px"><div class="fr" style="--t:-6px"><img class="pl" src="images/spring-rolls-lg.webp" alt="FRESH SPRING ROLLS" loading="lazy" style="--l:-33.0px;--t:-175.0px;--iw:233.4px"></div><div class="tx"><div class="nm"><span>FRESH SPRING ROLLS</span><span class="vi">gỏi cuốn</span></div><div class="pcs">(2 PIECES)<span class="veg">VEGGIE OPTION AVAILABLE</span></div><p>pork, shrimp, rice vermicelli &amp; vegetables <br class="d">wrapped in rice paper, served with peanut sauce</p></div></div><div class="side a" style="--x:201px;--y:389px;--w:440px"><div class="fr" style="--t:-4px"><img class="pl" src="images/bao-buns-lg.webp" alt="PORK BELLY BAO BUNS" loading="lazy" style="--l:-15.0px;--t:-60.0px;--iw:173.2px"></div><div class="tx"><div class="nm"><span>PORK BELLY BAO BUNS</span><span class="vi">bánh bao</span></div><div class="pcs">(2 PIECES)</div><p>with carrots, daikon, cucumber, cilantro, <br class="d">hoisin sauce &amp; Sriracha mayo</p></div></div><div class="side a" style="--x:201px;--y:524px;--w:440px"><div class="fr" style="--t:-5px"><img class="pl" src="images/salmon-rolls-lg.webp" alt="FIRECRACKER SALMON ROLLS" loading="lazy" style="--l:-34.0px;--t:0.0px;--iw:225.6px"></div><div class="tx"><div class="nm"><span>FIRECRACKER SALMON ROLLS</span><span class="vi">chả giò cá</span></div><div class="pcs">(2 PIECES)</div><p>deep-fried and served with Asian cole slaw <br class="d">&amp; sesame-soy sauce</p></div></div><div class="side a" style="--x:201px;--y:658px;--w:440px"><div class="fr" style="--t:-4px"><img class="pl" src="images/crab-puffs-lg.webp" alt="CRAB PUFFS" loading="lazy" style="--l:0.0px;--t:-42.0px;--iw:158.2px"></div><div class="tx"><div class="nm"><span>CRAB PUFFS</span><span class="vi">bánh cua</span></div><div class="pcs">(5 PIECES)</div><p>deep-fried wontons filled with crab meat, <br class="d">onions &amp; cream cheese, served with <br class="d">sweet chili sauce</p></div></div></div>
+
+  <div class="panel bunp a" style="--x:651px;--y:25px;--w:789px;height:432px"></div>
+  <div class="ring a d" style="--x:1126px;--y:-42px;--d:514px"><div class="in"><img src="images/bun-bowl-lg.webp" alt="Bún" style="left:-70px;top:-252px;width:566px"></div></div>
+  <div class="bunwrap">
+    <div class="m mring"><img src="images/bun-bowl-lg.webp" alt=""></div>
+    <h2 class="a sec" style="--x:671px;--y:47px">NOODLE SALAD BOWLS <em>BÚN</em></h2>
+    <p class="caps a r" style="--x:660px;--y:110px;--w:469px">RICE VERMICELLI WITH SLICED CUCUMBERS, <br class="d">CABBAGE, LETTUCE, BEAN SPROUTS, CILANTRO, <br class="d">MINT, PICKLED CARROTS &amp; DAIKON RADISH, <br class="d">TOPPED WITH SCALLIONS, ROASTED PEANUTS <br class="d">&amp; SWEET FISH SAUCE VINAIGRETTE</p>
+    <div class="choose a" style="--x:684px;--y:225px">SERVED WITH YOUR CHOICE OF <u>2 ITEMS</u> :</div>
+    <div class="opts"><div class="opt a" style="--x:702px;--y:265px;--w:203px"><b>GRILLED PORK</b><span class="vi">thịt nướng</span></div><div class="opt a" style="--x:920px;--y:265px;--w:203px"><b>PORK EGG ROLL</b><span class="vi">chả giò</span></div><div class="opt a" style="--x:702px;--y:302px;--w:203px"><b>GRILLED CHICKEN</b><span class="vi">gà nướng</span></div><div class="opt a" style="--x:920px;--y:302px;--w:203px"><b>VEGGIE EGG ROLL</b><span class="vi">chả giò chay</span></div><div class="opt a" style="--x:702px;--y:338px;--w:203px"><b>GRILLED SHRIMP</b><span class="vi">tôm nướng</span></div><div class="opt a" style="--x:920px;--y:338px;--w:203px"><b>TOFU &amp; VEGGIES</b><span class="vi">đậu hũ</span></div></div>
+    <div class="script a " style="--x:698px;--y:376px">Add-ons</div>
+    <ul class="adl a" style="--x:855px;--y:378px"><li>- EXTRA MEAT $4</li><li>- SHRIMP (x3) $4</li><li>- EGG ROLL $1.50</li><li>- FRIED EGG $1.50</li></ul>
+    <div class="disc a " style="--x:1132px;--y:328px;--d:115px;--fs:50px"><span><sup>$</sup>12</span></div>
+  </div>
+
+  <div class="salpics">
+    <div class="sp a" style="--x:653px;--y:485px;--w:220px;height:95px"><img class="pl" src="images/lotus-salad-lg.webp" alt="Gỏi ngó sen" loading="lazy" style="--l:-28.0px;--t:-41.0px;--iw:257.3px"></div>
+    <div class="sp a" style="--x:653px;--y:587px;--w:220px;height:96px"><img class="pl" src="images/chicken-salad-lg.webp" alt="Gỏi gà" loading="lazy" style="--l:-24.0px;--t:-131.0px;--iw:284.3px"></div>
+    <div class="sp a" style="--x:653px;--y:690px;--w:220px;height:95px"><img class="pl" src="images/papaya-salad-lg.webp" alt="Gỏi đu đủ" loading="lazy" style="--l:0.0px;--t:-91.0px;--iw:278.1px"></div>
+  </div>
+  <div class="band a d" style="--x:873px;--y:486px;--w:488px;height:69px"></div>
+  <h2 class="a sec" style="--x:905px;--y:496px">SMALL SALADS <em>GỎI</em></h2>
+  <div class="disc a " style="--x:1296px;--y:481px;--d:114px;--fs:50px"><span><sup>$</sup>7</span></div>
+  <div class="sals"><div class="sal a" style="--x:905px;--y:575px"><div class="nm"><span>LOTUS ROOT SALAD</span><span class="vi">gỏi ngó sen</span></div><p class="a2" style="--dy:30px">with carrots, daikon, shrimp, onions, mint, peanuts &amp; dressing</p></div><div class="sal a" style="--x:905px;--y:646px"><div class="nm"><span>CHICKEN CABBAGE SALAD</span><span class="vi">gỏi gà</span></div><p class="a2" style="--dy:30px">with onions, mint, cilantro, sesame seeds, peanuts &amp; dressing</p></div><div class="sal a" style="--x:905px;--y:718px"><div class="nm"><span>GREEN PAPAYA SALAD</span><span class="vi">gỏi đu đủ</span></div><p class="a2" style="--dy:30px">with carrots, shrimp, onions, mint, peanuts &amp; dressing</p></div></div>
+</div></section>
+
+<section class="board b3"><div class="stage">
+  <div class="panel ricep a" style="--x:0px;--y:25px;--w:788px;height:432px"></div>
+  <div class="ring a d" style="--x:-207px;--y:-42px;--d:514px"><div class="in"><img src="images/rice-plate-lg.webp" alt="Cơm dĩa" style="left:3px;top:-103px;width:525px;transform:scaleX(-1)"></div></div>
+  <div class="ricewrap">
+    <div class="m mring"><img src="images/rice-plate-lg.webp" alt=""></div>
+    <div class="disc a " style="--x:187px;--y:324px;--d:114px;--fs:50px"><span><sup>$</sup>14</span></div>
+    <h2 class="a sec" style="--x:290px;--y:47px">RICE PLATES <em>CƠM DĨA</em></h2>
+    <p class="caps a" style="--x:298px;--y:108px;--w:480px">COMBO PLATE SERVED WITH STEAMED RICE, <br class="d"><span class="d">&nbsp;</span>A PORK EGG ROLL, SALAD GARNISH WITH HOUSE <br class="d"><span class="d">&nbsp;&nbsp;</span>VINAIGRETTE &amp; TOPPED WITH SCALLIONS</p>
+    <div class="choose a" style="--x:323px;--y:177px">SERVED WITH YOUR CHOICE OF <u>1 ITEM</u> :</div>
+    <div class="opts"><div class="opt a" style="--x:324px;--y:218px;--w:244px"><b>GRILLED PORK CHOP<i>*</i></b><span class="vi">sườn nướng</span></div><div class="opt a" style="--x:588px;--y:218px;--w:184px"><b>GRILLED PORK</b><span class="vi">thịt nướng</span></div><div class="opt a" style="--x:324px;--y:254px;--w:244px"><b>GRILLED CHICKEN<i>*</i></b><span class="vi">gà nướng</span></div><div class="opt a" style="--x:588px;--y:254px;--w:184px"><b>SHAKEN BEEF</b><span class="vi">bò lúc lắc</span></div><div class="opt a" style="--x:324px;--y:290px;--w:244px"><b>GRILLED SHRIMP</b><span class="vi">tôm nướng</span></div><div class="opt a" style="--x:588px;--y:290px;--w:184px"><b>TOFU &amp; VEGGIES</b><span class="vi">đậu hũ</span></div></div>
+    <div class="script a " style="--x:318px;--y:339px">Add-ons</div>
+    <ul class="adl a" style="--x:466px;--y:351px"><li>- SHRIMP (x3) $4</li><li>- EGG ROLL $1.50</li><li>- FRIED EGG $1.50</li></ul>
+    <div class="note a" style="--x:323px;--y:423px"><i>*</i> PLEASE ALLOW 15-20 MIN. COOKING TIME</div>
+  </div>
+
+  <div class="curry a" style="--x:25px;--y:486px;--w:491px;height:293px">
+    <h2>CURRY SPECIAL</h2>
+    <p class="caps">VIETNAMESE CURRY<br>WITH CARROTS, POTATOES<br>&amp; ONIONS, SERVED WITH<br>YOUR CHOICE OF:</p>
+    <div class="cp"><div><b>CHICKEN</b><small>OR</small><b>TOFU</b></div><div class="script">plus</div><div><b>RICE</b><small>OR</small><b>BAGUETTE</b></div></div>
+    <div class="cimg"><img class="pl" src="images/curry-lg.webp" alt="Cà ri" loading="lazy" style="--l:-48.0px;--t:-47.0px;--iw:244.8px"></div>
+  </div>
+  <div class="disc a blk" style="--x:419px;--y:468px;--d:114px;--fs:50px"><span><sup>$</sup>9</span></div>
+
+  <div class="coffee a" style="--x:548px;--y:486px;--w:236px;height:293px">
+    <div class="cph"><img class="pl" src="images/coffee-lg.webp" alt="Cà phê sữa đá" loading="lazy" style="--l:-3.0px;--t:-22.0px;--iw:164.0px"></div>
+    <h2>VIETNAMESE<br>ICED COFFEE</h2>
+    <div class="vi">cà phê sữa đá</div>
+    <p class="caps">DARK FRENCH <br class="d">ROAST COFFEE <br class="d">SLOW-DRIPPED <br class="d">&amp; MIXED WITH <br class="d">SWEETENED <br class="d">CONDENSED MILK</p>
+  </div>
+  <div class="disc a " style="--x:531px;--y:611px;--d:82px;--fs:36px"><span><sup>$</sup>5<sup class="c">50</sup></span><small>16oz</small></div>
+
+  <div class="dphoto d"><img src="images/drinks-lg.webp" alt="" aria-hidden="true">
+    <svg viewBox="0 0 100 104" class="arrow" aria-hidden="true"><path d="M4 8 C40 0 78 20 88 80" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M74 66 L88 84 L97 62" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="drinks">
+    <div class="dband a" style="--x:812px;--y:25px;--w:533px;height:72px"></div>
+    <h2 class="a sec" style="--x:833px;--y:39px">ICED DRINKS <em>THỨC UỐNG</em></h2>
+    <div class="dlist"><div class="dli a" style="--x:833px;--y:108px"><b>PEACH GINGER ICED TEA</b><span class="vi">trà đào gừng</span></div><div class="dli a" style="--x:833px;--y:138px"><b>PASSION FRUIT ICED TEA</b><span class="vi">trà chanh dây</span></div><div class="dli a" style="--x:833px;--y:168px"><b>LYCHEE ICED TEA</b><span class="vi">trà vải</span></div><div class="dli a" style="--x:833px;--y:198px"><b>MANGO ICED TEA</b><span class="vi">trà xoài</span></div><div class="dli a" style="--x:833px;--y:228px"><b>STRAWBERRY ICED TEA</b><span class="vi">trà dâu</span></div><div class="dli a" style="--x:833px;--y:258px"><b>FRESH-SQUEEZED LIMEADE</b><span class="vi">chanh vắt</span></div></div>
+    <div class="dband a" style="--x:812px;--y:329px;--w:467px;height:71px"></div>
+    <h2 class="a sec" style="--x:833px;--y:341px">MILK TEAS <em>TRÀ SỮA</em></h2>
+    <div class="dlist"><div class="dli a" style="--x:833px;--y:413px"><b>MILK TEA</b><span class="vi">trà sữa</span></div><div class="dli a" style="--x:833px;--y:443px"><b>GREEN MILK TEA</b><span class="vi">trà xanh sữa</span></div><div class="dli a" style="--x:833px;--y:473px"><b>THAI MILK TEA</b><span class="vi">trà Thái</span></div><div class="dli a" style="--x:833px;--y:503px"><b>TARO MILK TEA</b><span class="vi">trà sữa khoai môn</span></div></div>
+    <div class="dband a" style="--x:812px;--y:579px;--w:406px;height:72px"></div>
+    <h2 class="a sec" style="--x:833px;--y:591px">SMOOTHIES <em>SINH TỐ</em></h2>
+    <div class="dlist two"><div class="dli a" style="--x:833px;--y:664px"><b>TARO</b><span class="vi">khoai môn</span></div><div class="dli a" style="--x:833px;--y:694px"><b>COCONUT</b><span class="vi">dừa</span></div><div class="dli a" style="--x:833px;--y:724px"><b>MANGO</b><span class="vi">xoài</span></div><div class="dli a" style="--x:996px;--y:664px"><b>AVOCADO</b><span class="vi">bơ</span></div><div class="dli a" style="--x:996px;--y:694px"><b>HONEYDEW</b><span class="vi">dưa xanh</span></div><div class="dli a" style="--x:996px;--y:724px"><b>STRAWBERRY</b><span class="vi">dâu</span></div></div>
+    <div class="dprices">
+      <div class="disc a " style="--x:1233px;--y:248px;--d:114px;--fs:50px"><span><sup>$</sup>4<sup class="c">50</sup></span><small>16oz</small></div>
+      <div class="disc a " style="--x:1308px;--y:350px;--d:114px;--fs:50px"><span><sup>$</sup>5<sup class="c">50</sup></span><small>20oz</small></div>
+      <div class="disc a blk boba" style="--x:1212px;--y:445px;--d:82px;--fs:30px"><small>ADD<br>BOBA</small><span>75<sup class="c">¢</sup></span></div>
+    </div>
+  </div>
+</div></section>
+<footer>Bánh Mì Bistro · Vietnamese Eatery · Giá tính bằng USD, chưa gồm thuế.</footer>
+<script>
+{
+const fit=()=>{const w=document.documentElement.clientWidth;const z=w>=900?Math.min(1,w/1440):1;document.querySelectorAll('.stage').forEach(s=>s.style.zoom=z)};
+fit();addEventListener('resize',fit);
+}
+</script>
+
+</body></html>
