@@ -90,7 +90,9 @@ section:last-of-type{border-bottom:0}
 .drinks{columns:3 280px;column-gap:32px}
 .dl{break-inside:avoid;margin-bottom:26px}
 .dl h3{font-size:26px;font-weight:600;display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
-.dl h3 span{color:var(--redink)}
+.dl h3 .hv{text-decoration:none;color:var(--redink);white-space:nowrap}
+.dl h3{flex-wrap:wrap;row-gap:2px}.dl h3 em{margin-left:auto}
+.dl h3 span{color:var(--ink)}
 .dl h3 em{font:700 22px/1 Oswald,sans-serif;font-style:normal;white-space:nowrap;color:var(--ink)}
 .dl h3 em small{font:500 13px Barlow,sans-serif;color:var(--soft);margin-left:4px}
 .dli{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -251,8 +253,8 @@ const S=[
  {id:'do-uong',type:'drinks',en:'Drinks',vi:'Thức uống',chip:'Drinks',
   pics:['coffee','drinks'],
   lists:[
-   {en:'Vietnamese iced coffee',vi:'Cà phê',sizes:[[6.5,'16oz']],items:[['Cà phê sữa đá','Dark French roast coffee, slow-dripped & mixed with sweetened condensed milk']]},
-   {en:'Iced drinks',vi:'Trà',sizes:[[5.5,'16oz'],[6.5,'20oz']],items:[['Peach Ginger Iced Tea','trà đào gừng'],['Passion Fruit Iced Tea','trà chanh dây'],['Lychee Iced Tea','trà vải'],['Mango Iced Tea','trà xoài'],['Strawberry Iced Tea','trà dâu'],['Fresh-squeezed Limeade','chanh vắt']]},
+   {en:'Vietnamese iced coffee',vi:'Cà phê sữa đá',sizes:[[6.5,'16oz']],items:[['Dark French Roast','slow-dripped & mixed with sweetened condensed milk']]},
+   {en:'Iced drinks',vi:'Thức uống',sizes:[[5.5,'16oz'],[6.5,'20oz']],items:[['Peach Ginger Iced Tea','trà đào gừng'],['Passion Fruit Iced Tea','trà chanh dây'],['Lychee Iced Tea','trà vải'],['Mango Iced Tea','trà xoài'],['Strawberry Iced Tea','trà dâu'],['Fresh-squeezed Limeade','chanh vắt']]},
    {en:'Milk teas',vi:'Trà sữa',sizes:[[5.5,'16oz'],[6.5,'20oz']],items:[['Milk Tea','trà sữa'],['Green Milk Tea','trà xanh sữa'],['Thai Milk Tea','trà Thái'],['Taro Milk Tea','trà sữa khoai môn']],extra:'Add boba 75¢'},
    {en:'Smoothies',vi:'Sinh tố',sizes:[[5.5,'16oz'],[6.5,'20oz']],items:[['Taro','khoai môn'],['Avocado','bơ'],['Coconut','dừa'],['Honeydew','dưa xanh'],['Mango','xoài'],['Strawberry','dâu']]}]}
 ];
@@ -295,8 +297,8 @@ function combo(s){
    <div class="cta"><span class="price">${money(s.price)}</span>${addBtn(id)}</div></div></div>`;
 }
 function drinks(s){
-  return `<div class="drinkpic">${s.pics.map(p=>`<button type="button" data-img="${p}" data-cap="${p==='coffee'?'Cà phê sữa đá':'Iced teas &amp; milk teas'}|" aria-label="View photo"><img src="images/${p}-lg.webp" alt="" loading="lazy"></button>`).join('')}</div>
-  <div class="drinks">${s.lists.map((l,j)=>`<div class="dl"><h3><span>${esc(l.en)}</span><em>${l.sizes.map(([p,z])=>`${money(p)}<small>${z}</small>`).join(' <i>·</i> ')}</em></h3>
+  return `<div class="drinkpic">${s.pics.map(p=>`<button type="button" data-img="${p}" data-cap="${p==='coffee'?'Vietnamese iced coffee':'Iced teas &amp; milk teas'}|" aria-label="View photo"><img src="images/${p}-lg.webp" alt="" loading="lazy"></button>`).join('')}</div>
+  <div class="drinks">${s.lists.map((l,j)=>`<div class="dl"><h3><span>${esc(l.en)} <u class="hv">${esc(l.vi)}</u></span><em>${l.sizes.map(([p,z])=>`${money(p)}<small>${z}</small>`).join(' <i>·</i> ')}</em></h3>
    ${l.items.map(([e,v],i)=>`<div class="dli" data-hay="${esc(norm(e+' '+v+' '+l.en+' '+l.vi))}"><div><b>${esc(e)}</b><div class="vi">${esc(v)}</div></div><span class="szs">${l.sizes.map(([p,z])=>{const id=reg(`${s.id}-${j}-${i}-${z}`,`${e} (${z})`,v,p);return `<button class="add sz${cart[id]?' in':''}" type="button" data-add="${id}" data-lbl="${z}" aria-label="Add ${esc(e)} ${z}">${z} ${cart[id]?'×'+cart[id]:'+'}</button>`}).join('')}</span></div>`).join('')}
    ${l.extra?`<p class="extra">${esc(l.extra)}</p>`:''}</div>`).join('')}</div>`;
 }
