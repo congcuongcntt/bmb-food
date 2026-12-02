@@ -1,6 +1,6 @@
 # Bánh Mì Bistro menu
 
-Trang menu tĩnh. Trang gốc chuyển thẳng tới `/menu/` (file `_redirects`, kèm `index.html` chuyển hướng dự phòng).
+Trang menu tĩnh. Bản tra cứu nằm ở trang gốc `/` (đường dẫn cũ `/menu/` chuyển về `/`).
 
-- `/menu/`: bản tra cứu (tìm món, lọc mục)
+- `/`: bản tra cứu (tìm món, lọc mục)
 - `/print/`: bản giống thực đơn in PDF
