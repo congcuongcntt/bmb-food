@@ -124,8 +124,30 @@ dialog::backdrop{background:rgba(0,0,0,.82)}
 dialog img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px;display:block}
 dialog p{font:600 22px/1.2 Oswald,sans-serif;text-transform:uppercase;margin:12px 0 0;display:flex;justify-content:space-between;gap:12px}
 dialog .x{position:absolute;right:8px;top:8px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;cursor:pointer}
-footer{background:var(--band);padding-block:28px 110px;font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sf{--sf-head:Oswald,Impact,sans-serif;--sf-hw:600;--sf-body:Barlow,system-ui,sans-serif}
+.sf{--sf-red:var(--red,#ff1616);--sf-band:#d9d9d9;background:var(--sf-band);color:#141414;margin-top:40px;font-family:var(--sf-body);border-top:6px solid var(--sf-red)}
+.sf-in{max-width:1240px;margin:0 auto;padding:40px 16px 28px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start}
+.sf-h{font-family:var(--sf-head);font-weight:var(--sf-hw,400);font-size:44px;line-height:1;margin:0 0 14px;text-transform:uppercase;letter-spacing:.01em}
+.sf-h span{color:var(--sf-red)}
+.sf-about p{font-size:17px;line-height:1.55;margin:0 0 20px;max-width:60ch}
+.sf-contact{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.sf-contact a{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none;background:#fff;border-radius:12px;padding:10px 14px;max-width:440px;transition:box-shadow .15s}
+.sf-contact a:hover,.sf-contact a:focus-visible{box-shadow:0 0 0 2px var(--sf-red);outline:none}
+.sf-contact svg{flex:none;width:38px;height:38px;padding:8px;border-radius:50%;background:var(--sf-red);fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sf-contact span{font-size:17px;font-weight:600;line-height:1.25}
+.sf-contact small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6a6a6a}
+.sf-hours{background:#fff;border-radius:14px;padding:22px 22px 14px}
+.sf-hours dl{margin:0}
+.sf-hours dl>div{display:flex;justify-content:space-between;gap:12px;padding:9px 8px;border-bottom:1.5px dashed #c9c9c9;font-size:16px;border-radius:6px}
+.sf-hours dl>div:last-child{border-bottom:0}
+.sf-hours dt{font-weight:700}
+.sf-hours dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sf-hours .off dd{color:var(--sf-red);font-weight:700}
+.sf-hours .today{background:var(--sf-red);color:#fff;border-bottom-color:transparent}
+.sf-hours .today dd{color:#fff}
+.sf-hours em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--sf-red);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.sf-base{max-width:1240px;margin:0 auto;padding:14px 16px 24px;border-top:1px solid #bdbdbd;display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;font-size:13px;color:#555}
+@media(max-width:760px){.sf-in{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:30px}.sf-h{font-size:36px}.sf-about p{font-size:16px}.sf-hours{padding:18px 14px 10px}}
 mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;border-radius:3px}
 @media(max-width:820px){.combo{grid-template-columns:minmax(0,1fr)}.top .wrap{grid-template-columns:minmax(0,1fr) 30%;min-height:320px}.heroBox{width:52%}}
 @media(max-width:600px){html{scroll-padding-top:66px}section{scroll-margin-top:66px}.top .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-block:200px 22px;gap:10px}.heroBox{left:0;bottom:auto;width:100%;height:290px;-webkit-mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 72%,transparent 100%);mask-image:linear-gradient(to bottom,#000 45%,rgba(0,0,0,.4) 72%,transparent 100%)}.logo{width:min(250px,64%)}.lead{font-size:13px;max-width:none}.dish{grid-template-columns:84px minmax(0,1fr)}.ph{width:84px;height:84px}.dish h3{font-size:20px}.disc{width:68px;height:68px;font-size:24px}.opts{grid-template-columns:minmax(0,1fr)}.drinkpic{grid-template-columns:minmax(0,1fr)}.adds{flex-direction:column;gap:8px}}
@@ -151,7 +173,32 @@ mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;bord
 
 <main class="gut"><div class="wrap" id="menu"></div></main>
 
-<footer class="gut"><div class="wrap"><span>Bánh Mì Bistro · Vietnamese Eatery</span><span>Giá tính bằng USD, chưa gồm thuế.</span></div></footer>
+<footer class="sf">
+ <div class="sf-in">
+  <div class="sf-about">
+   <h2 class="sf-h">Banh Mi Bistro <span>Vietnamese Eatery</span></h2>
+   <p>Experience the best of Vietnamese sandwiches, noodles, and salads at Banh Mi Bistro. Enjoy in-house bread, flavorful pate, and a variety of vegetarian options. With quick service, friendly staff, and ample parking, it's the perfect spot for a delicious lunch or dinner in Phoenix.</p>
+   <ul class="sf-contact">
+    <li><a href="https://www.google.com/maps/search/?api=1&amp;query=2340+W+Bell+Rd+Ste+110+Phoenix+AZ+85023" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.6 7-12a7 7 0 1 0-14 0c0 5.4 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span><small>Address</small>2340 W Bell Rd Ste 110 Phoenix, AZ 85023</span></a></li>
+    <li><a href="tel:+16028433637"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small>Hotline</small>(602) 843-3637</span></a></li>
+   </ul>
+  </div>
+  <div class="sf-hours" role="region" aria-labelledby="sf-oh">
+   <h2 class="sf-h" id="sf-oh">Opening <span>Hours</span></h2>
+   <dl>
+    <div data-d="1"><dt>Monday</dt><dd>11:00 AM - 6:00 PM</dd></div>
+    <div data-d="2"><dt>Tuesday</dt><dd>11:00 AM - 6:00 PM</dd></div>
+    <div data-d="3"><dt>Wednesday</dt><dd>11:00 AM - 6:00 PM</dd></div>
+    <div data-d="4"><dt>Thursday</dt><dd>11:00 AM - 6:00 PM</dd></div>
+    <div data-d="5"><dt>Friday</dt><dd>11:00 AM - 6:00 PM</dd></div>
+    <div data-d="6"><dt>Saturday</dt><dd>11:00 AM - 5:00 PM</dd></div>
+    <div data-d="0" class="off"><dt>Sunday</dt><dd>Closed</dd></div>
+   </dl>
+  </div>
+ </div>
+ <div class="sf-base"><span>© Banh Mi Bistro Vietnamese Eatery</span><span>Giá tính bằng USD, chưa gồm thuế.</span></div>
+</footer>
+<script>(()=>{try{const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Phoenix'})).getDay();const r=document.querySelector('.sf-hours [data-d="'+d+'"]');if(r){r.classList.add('today');r.querySelector('dt').insertAdjacentHTML('beforeend',' <em>Today</em>')}}catch(e){}})();</script>
 
 <div class="tray gut" id="tray" hidden>
   <div class="panel" id="panel" hidden></div>
