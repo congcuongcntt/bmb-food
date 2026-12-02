@@ -210,7 +210,7 @@ mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;bord
 <script>
 {
 const S=[
- {id:'banh-mi',en:'Bánh mì',vi:'Vietnamese sandwiches',chip:'Banh Mi',round:1,note:'Served on a fresh baguette with our homemade mayo, pickled carrots & daikon radish, cilantro, cucumber & jalapeño',
+ {id:'banh-mi',en:'Bánh mì',vi:'Vietnamese sandwiches',chip:'Banh Mi',round:1,redFirst:1,note:'Served on a fresh baguette with our homemade mayo, pickled carrots & daikon radish, cilantro, cucumber & jalapeño',
   items:[
    {k:1,en:'Classic',vi:'thịt nguội',p:9,d:'The traditional bánh mì with Vietnamese ham & bologna and our homemade pâté',img:'classic'},
    {k:2,en:'BMB Special',vi:'trứng thịt pâté',p:11,d:'Our signature bánh mì: grilled pork, fried eggs & our homemade pâté',img:'bmb-special',t:['Signature']},
@@ -272,7 +272,7 @@ const ORDER=false; /* set true to re-enable ordering */
 if(!ORDER)document.documentElement.classList.add('view-only');
 const addBtn=id=>!ORDER||ALL[id].p==null?'':`<button class="add${cart[id]?' in':''}" type="button" data-add="${id}" aria-label="Add ${esc(ALL[id].name)}">${cart[id]?'×'+cart[id]:'+'}</button>`;
 const disc=(p,size,dark)=>p==null?'':`<div class="disc${dark?' dark':''}">${money(p)}${size?`<small>${size}</small>`:''}</div>`;
-const head=s=>`<div class="sh"><h2>${esc(s.en)} <span>${esc(s.vi)}</span></h2>${disc(s.price,'',s.dark)}</div>${s.note?`<p class="note">${esc(s.note)}</p>`:''}`;
+const head=s=>`<div class="sh"><h2>${s.redFirst?`<span>${esc(s.en)}</span> ${esc(s.vi)}`:`${esc(s.en)} <span>${esc(s.vi)}</span>`}</h2>${disc(s.price,'',s.dark)}</div>${s.note?`<p class="note">${esc(s.note)}</p>`:''}`;
 const adds=a=>a?`<div class="adds"><span class="t">Add-ons</span><ul>${a.map(([n,p])=>`<li>${esc(n)} <span>${money(p)}</span></li>`).join('')}</ul></div>`:'';
 function dish(s,it,i){
   const id=reg(s.id+'-'+i,it.en,it.vi,it.p);
