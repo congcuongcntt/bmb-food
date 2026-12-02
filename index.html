@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Menu Bánh Mì Bistro</title>
+<title>Bánh Mì Bistro Menu</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Thực đơn Bánh Mì Bistro: bánh mì, khai vị, bún, gỏi, cơm dĩa, cà ri và đồ uống.">
+<meta name="description" content="Bánh Mì Bistro menu: bánh mì, small sides, noodle salad bowls, small salads, rice plates, curry and drinks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap&subset=vietnamese" rel="stylesheet">
 <style>
@@ -162,14 +162,14 @@ mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;bord
       <p class="lead">Served on a fresh baguette with our homemade mayo, pickled carrots &amp; daikon radish, cilantro, cucumber &amp; jalapeño</p>
       <label class="search" for="q">
         <span aria-hidden="true">⌕</span>
-        <input id="q" type="search" placeholder="Tìm món: gà, chay, tôm, trà sữa…" autocomplete="off">
-        <button id="qx" type="button" aria-label="Xóa tìm kiếm" hidden>×</button>
+        <input id="q" type="search" placeholder="Search: chicken, veggie, shrimp, milk tea…" autocomplete="off">
+        <button id="qx" type="button" aria-label="Clear search" hidden>×</button>
       </label>
     </div>
   </div>
 </header>
 
-<nav class="gut" aria-label="Danh mục"><div class="chips" id="chips"></div></nav>
+<nav class="gut" aria-label="Categories"><div class="chips" id="chips"></div></nav>
 
 <main class="gut"><div class="wrap" id="menu"></div></main>
 
@@ -196,21 +196,21 @@ mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit;bord
    </dl>
   </div>
  </div>
- <div class="sf-base"><span>© Banh Mi Bistro Vietnamese Eatery</span><span>Giá tính bằng USD, chưa gồm thuế.</span></div>
+ <div class="sf-base"><span>© Banh Mi Bistro Vietnamese Eatery</span><span>Prices in USD, tax not included.</span></div>
 </footer>
 <script>(()=>{try{const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Phoenix'})).getDay();const r=document.querySelector('.sf-hours [data-d="'+d+'"]');if(r){r.classList.add('today');r.querySelector('dt').insertAdjacentHTML('beforeend',' <em>Today</em>')}}catch(e){}})();</script>
 
 <div class="tray gut" id="tray" hidden>
   <div class="panel" id="panel" hidden></div>
-  <div class="bar"><span class="sum" id="sum"></span><button class="btn" id="toggle" type="button">Xem món đã chọn</button></div>
+  <div class="bar"><span class="sum" id="sum"></span><button class="btn" id="toggle" type="button">View selection</button></div>
 </div>
 
-<dialog id="lb"><button class="x" type="button" aria-label="Đóng">×</button><img alt=""><p></p></dialog>
+<dialog id="lb"><button class="x" type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 
 <script>
 {
 const S=[
- {id:'banh-mi',en:'Bánh mì',vi:'Vietnamese sandwiches',chip:'Bánh mì',round:1,note:'Served on a fresh baguette with our homemade mayo, pickled carrots & daikon radish, cilantro, cucumber & jalapeño',
+ {id:'banh-mi',en:'Bánh mì',vi:'Vietnamese sandwiches',chip:'Banh Mi',round:1,note:'Served on a fresh baguette with our homemade mayo, pickled carrots & daikon radish, cilantro, cucumber & jalapeño',
   items:[
    {k:1,en:'Classic',vi:'thịt nguội',p:9,d:'The traditional bánh mì with Vietnamese ham & bologna and our homemade pâté',img:'classic'},
    {k:2,en:'BMB Special',vi:'trứng thịt pâté',p:11,d:'Our signature bánh mì: grilled pork, fried eggs & our homemade pâté',img:'bmb-special',t:['Signature']},
@@ -224,31 +224,31 @@ const S=[
    {k:10,en:'Veggie',vi:'chay',p:9,d:'Lightly-fried & marinated tofu',img:'veggie',t:['Vegetarian']},
    {k:11,en:'Cheeseburger Bánh mì',vi:'',p:10,d:'Ground beef, sautéed onions, American cheese & ketchup',img:'cheeseburger'}],
   adds:[['Cheese',2],['Avocado',2],['Fried eggs (x2)',3],['Chips',1.75],['Soft drink, free refills',2.75]]},
- {id:'khai-vi',en:'Small sides',vi:'Khai vị',chip:'Khai vị',price:7,
+ {id:'khai-vi',en:'Small sides',vi:'Khai vị',chip:'Small Sides',price:7,
   items:[
    {en:'Pork Egg Rolls',vi:'chả giò',p:7,q:'3 pieces',d:'Deep-fried & served with fresh vegetables & fish sauce',img:'egg-rolls',t:['Veggie option available']},
    {en:'Fresh Spring Rolls',vi:'gỏi cuốn',p:7,q:'2 pieces',d:'Pork, shrimp, rice vermicelli & vegetables wrapped in rice paper, served with peanut sauce',img:'spring-rolls',t:['Veggie option available']},
    {en:'Pork Belly Bao Buns',vi:'bánh bao',p:7,q:'2 pieces',d:'With carrots, daikon, cucumber, cilantro, hoisin sauce & Sriracha mayo',img:'bao-buns'},
    {en:'Firecracker Salmon Rolls',vi:'chả giò cá',p:7,q:'2 pieces',d:'Deep-fried and served with Asian cole slaw & sesame-soy sauce',img:'salmon-rolls'},
    {en:'Crab Puffs',vi:'bánh cua',p:7,q:'5 pieces',d:'Deep-fried wontons filled with crab meat, onions & cream cheese, served with sweet chili sauce',img:'crab-puffs'}]},
- {id:'bun',type:'combo',en:'Noodle salad bowls',vi:'Bún',chip:'Bún',price:13,img:'bun-bowl',pickN:2,
+ {id:'bun',type:'combo',en:'Noodle salad bowls',vi:'Bún',chip:'Noodle Bowls',price:13,img:'bun-bowl',pickN:2,
   note:'Rice vermicelli with sliced cucumbers, cabbage, lettuce, bean sprouts, cilantro, mint, pickled carrots & daikon radish, topped with scallions, roasted peanuts & sweet fish sauce vinaigrette',
   opts:[['Grilled pork','thịt nướng'],['Pork egg roll','chả giò'],['Grilled chicken','gà nướng'],['Veggie egg roll','chả giò chay'],['Grilled shrimp','tôm nướng'],['Tofu & veggies','đậu hũ']],
   adds:[['Extra meat',4],['Shrimp (x3)',4],['Egg roll',1.5],['Fried egg',1.5]]},
- {id:'goi',en:'Small salads',vi:'Gỏi',chip:'Gỏi',price:8,
+ {id:'goi',en:'Small salads',vi:'Gỏi',chip:'Small Salads',price:8,
   items:[
    {en:'Lotus Root Salad',vi:'gỏi ngó sen',p:8,d:'With carrots, daikon, shrimp, onions, mint, peanuts & dressing',img:'lotus-salad'},
    {en:'Chicken Cabbage Salad',vi:'gỏi gà',p:8,d:'With onions, mint, cilantro, sesame seeds, peanuts & dressing',img:'chicken-salad'},
    {en:'Green Papaya Salad',vi:'gỏi đu đủ',p:8,d:'With carrots, shrimp, onions, mint, peanuts & dressing',img:'papaya-salad'}]},
- {id:'com-dia',type:'combo',en:'Rice plates',vi:'Cơm dĩa',chip:'Cơm dĩa',price:15,img:'rice-plate',pickN:1,
+ {id:'com-dia',type:'combo',en:'Rice plates',vi:'Cơm dĩa',chip:'Rice Plates',price:15,img:'rice-plate',pickN:1,
   note:'Combo plate served with steamed rice, a pork egg roll, salad garnish with house vinaigrette & topped with scallions',
   opts:[['Grilled pork chop*','sườn nướng'],['Grilled pork','thịt nướng'],['Grilled chicken*','gà nướng'],['Shaken beef','bò lúc lắc'],['Grilled shrimp','tôm nướng'],['Tofu & veggies','đậu hũ']],
   foot:'* Please allow 15–20 min. cooking time',
   adds:[['Shrimp (x3)',4],['Egg roll',1.5],['Fried egg',1.5]]},
- {id:'ca-ri',type:'combo',en:'Curry special',vi:'Cà ri',chip:'Cà ri',price:10,img:'curry',pickN:'1 + 1',dark:1,
+ {id:'ca-ri',type:'combo',en:'Curry special',vi:'Cà ri',chip:'Curry',price:10,img:'curry',pickN:'1 + 1',dark:1,
   note:'Vietnamese curry with carrots, potatoes & onions, served with your choice of',
   opts:[['Chicken','gà'],['Rice','cơm'],['Tofu','đậu hũ'],['Baguette','bánh mì']],pickLabel:'Chicken or tofu, plus rice or baguette'},
- {id:'do-uong',type:'drinks',en:'Drinks',vi:'Thức uống',chip:'Đồ uống',
+ {id:'do-uong',type:'drinks',en:'Drinks',vi:'Thức uống',chip:'Drinks',
   pics:['coffee','drinks'],
   lists:[
    {en:'Vietnamese iced coffee',vi:'Cà phê',sizes:[[6.5,'16oz']],items:[['Cà phê sữa đá','Dark French roast coffee, slow-dripped & mixed with sweetened condensed milk']]},
@@ -268,9 +268,9 @@ let cart={};
 try{cart=JSON.parse(localStorage.getItem('bmb-cart')||'{}')||{}}catch(e){cart={}}
 const save=()=>{try{localStorage.setItem('bmb-cart',JSON.stringify(cart))}catch(e){}};
 const reg=(id,name,vi,p)=>{ALL[id]={name,vi,p};return id};
-const ORDER=false; /* true để bật lại chức năng chọn món */
+const ORDER=false; /* set true to re-enable ordering */
 if(!ORDER)document.documentElement.classList.add('view-only');
-const addBtn=id=>!ORDER||ALL[id].p==null?'':`<button class="add${cart[id]?' in':''}" type="button" data-add="${id}" aria-label="Thêm ${esc(ALL[id].name)}">${cart[id]?'×'+cart[id]:'+'}</button>`;
+const addBtn=id=>!ORDER||ALL[id].p==null?'':`<button class="add${cart[id]?' in':''}" type="button" data-add="${id}" aria-label="Add ${esc(ALL[id].name)}">${cart[id]?'×'+cart[id]:'+'}</button>`;
 const disc=(p,size,dark)=>p==null?'':`<div class="disc${dark?' dark':''}">${money(p)}${size?`<small>${size}</small>`:''}</div>`;
 const head=s=>`<div class="sh"><h2>${esc(s.en)} <span>${esc(s.vi)}</span></h2>${disc(s.price,'',s.dark)}</div>${s.note?`<p class="note">${esc(s.note)}</p>`:''}`;
 const adds=a=>a?`<div class="adds"><span class="t">Add-ons</span><ul>${a.map(([n,p])=>`<li>${esc(n)} <span>${money(p)}</span></li>`).join('')}</ul></div>`:'';
@@ -278,7 +278,7 @@ function dish(s,it,i){
   const id=reg(s.id+'-'+i,it.en,it.vi,it.p);
   const hay=norm([it.en,it.vi,it.d,(it.t||[]).join(' '),s.en,s.vi].join(' '));
   return `<article class="dish" data-hay="${esc(hay)}">
-   <div class="ph-wrap">${it.k?`<span class="num">${it.k}</span>`:''}<button class="ph" type="button" data-img="${it.img}" data-cap="${esc(it.en)}|${money(it.p)}" aria-label="Xem ảnh ${esc(it.en)}"><img src="images/${it.img}.webp" alt="${esc(it.en)}" loading="lazy" width="560" height="560"></button></div>
+   <div class="ph-wrap">${it.k?`<span class="num">${it.k}</span>`:''}<button class="ph" type="button" data-img="${it.img}" data-cap="${esc(it.en)}|${money(it.p)}" aria-label="View photo of ${esc(it.en)}"><img src="images/${it.img}.webp" alt="${esc(it.en)}" loading="lazy" width="560" height="560"></button></div>
    <div><div class="row1"><h3>${esc(it.en)}</h3><span class="pr"><span class="price">${money(it.p)}</span>${addBtn(id)}</span></div>
    ${it.vi?`<div class="vi">${esc(it.vi)}</div>`:''}
    <p class="desc">${it.q?`<b>${esc(it.q)}.</b> `:''}${esc(it.d)}</p>
@@ -288,21 +288,21 @@ function combo(s){
   const id=reg(s.id,s.en,s.vi,s.price);
   const hay=norm([s.en,s.vi,s.note,s.opts.flat().join(' ')].join(' '));
   return `<div class="combo" data-hay="${esc(hay)}">
-   <button class="big" type="button" data-img="${s.img}" data-cap="${esc(s.en)}|${money(s.price)}" aria-label="Xem ảnh ${esc(s.en)}"><img src="images/${s.img}-lg.webp" alt="${esc(s.en)}" loading="lazy"></button>
+   <button class="big" type="button" data-img="${s.img}" data-cap="${esc(s.en)}|${money(s.price)}" aria-label="View photo of ${esc(s.en)}"><img src="images/${s.img}-lg.webp" alt="${esc(s.en)}" loading="lazy"></button>
    <div class="pick"><h3>${s.pickLabel?esc(s.pickLabel):`Served with your choice of ${s.pickN} item${s.pickN>1?'s':''}`}</h3>
    <div class="opts">${s.opts.map(([e,v])=>`<div class="opt"><b>${esc(e)}</b><span class="vi">${esc(v)}</span></div>`).join('')}</div>
    ${s.foot?`<p class="desc">${esc(s.foot)}</p>`:''}${adds(s.adds)}
    <div class="cta"><span class="price">${money(s.price)}</span>${addBtn(id)}</div></div></div>`;
 }
 function drinks(s){
-  return `<div class="drinkpic">${s.pics.map(p=>`<button type="button" data-img="${p}" data-cap="${p==='coffee'?'Cà phê sữa đá':'Trà &amp; trà sữa'}|" aria-label="Xem ảnh"><img src="images/${p}-lg.webp" alt="" loading="lazy"></button>`).join('')}</div>
-  <div class="drinks">${s.lists.map((l,j)=>`<div class="dl"><h3><span>${esc(l.vi)}</span><em>${l.sizes.map(([p,z])=>`${money(p)}<small>${z}</small>`).join(' <i>·</i> ')}</em></h3>
-   ${l.items.map(([e,v],i)=>`<div class="dli" data-hay="${esc(norm(e+' '+v+' '+l.en+' '+l.vi))}"><div><b>${esc(e)}</b><div class="vi">${esc(v)}</div></div><span class="szs">${l.sizes.map(([p,z])=>{const id=reg(`${s.id}-${j}-${i}-${z}`,`${e} (${z})`,v,p);return `<button class="add sz${cart[id]?' in':''}" type="button" data-add="${id}" data-lbl="${z}" aria-label="Thêm ${esc(e)} ${z}">${z} ${cart[id]?'×'+cart[id]:'+'}</button>`}).join('')}</span></div>`).join('')}
+  return `<div class="drinkpic">${s.pics.map(p=>`<button type="button" data-img="${p}" data-cap="${p==='coffee'?'Cà phê sữa đá':'Iced teas &amp; milk teas'}|" aria-label="View photo"><img src="images/${p}-lg.webp" alt="" loading="lazy"></button>`).join('')}</div>
+  <div class="drinks">${s.lists.map((l,j)=>`<div class="dl"><h3><span>${esc(l.en)}</span><em>${l.sizes.map(([p,z])=>`${money(p)}<small>${z}</small>`).join(' <i>·</i> ')}</em></h3>
+   ${l.items.map(([e,v],i)=>`<div class="dli" data-hay="${esc(norm(e+' '+v+' '+l.en+' '+l.vi))}"><div><b>${esc(e)}</b><div class="vi">${esc(v)}</div></div><span class="szs">${l.sizes.map(([p,z])=>{const id=reg(`${s.id}-${j}-${i}-${z}`,`${e} (${z})`,v,p);return `<button class="add sz${cart[id]?' in':''}" type="button" data-add="${id}" data-lbl="${z}" aria-label="Add ${esc(e)} ${z}">${z} ${cart[id]?'×'+cart[id]:'+'}</button>`}).join('')}</span></div>`).join('')}
    ${l.extra?`<p class="extra">${esc(l.extra)}</p>`:''}</div>`).join('')}</div>`;
 }
 $('#menu').innerHTML=S.map(s=>`<section id="${s.id}" class="${s.round?'round':''}">${head(s)}${
   s.type==='combo'?combo(s):s.type==='drinks'?drinks(s):`<div class="grid">${s.items.map((it,i)=>dish(s,it,i)).join('')}</div>${adds(s.adds)}`}</section>`).join('')+
-  `<div class="empty" id="empty" hidden><b>Không tìm thấy món</b>Thử từ khác, ví dụ “gà”, “tôm” hoặc “chay”.</div>`;
+  `<div class="empty" id="empty" hidden><b>No dishes found</b>Try another word, like “chicken”, “shrimp” or “veggie”.</div>`;
 $('#chips').innerHTML=S.map(s=>`<a class="chip" href="#${s.id}" data-id="${s.id}">${esc(s.chip)}</a>`).join('');
 /* search */
 const q=$('#q');
@@ -336,12 +336,12 @@ function renderCart(){
   const ids=Object.keys(cart).filter(id=>ALL[id]&&cart[id]>0);
   const count=ids.reduce((a,id)=>a+cart[id],0),total=ids.reduce((a,id)=>a+cart[id]*ALL[id].p,0);
   $('#tray').hidden=!count;
-  $('#sum').innerHTML=`${count} món<b>${money(+total.toFixed(2))}</b>`;
-  $('#panel').innerHTML=`<h3>Món đã chọn</h3>${ids.map(id=>`<div class="li"><span class="n">${esc(ALL[id].name)}${ALL[id].vi?`<small>${esc(ALL[id].vi)}</small>`:''}</span><span class="q"><button type="button" data-dec="${id}" aria-label="Bớt">−</button><b>${cart[id]}</b><button type="button" data-add="${id}" aria-label="Thêm">+</button></span><span class="price">${money(+(cart[id]*ALL[id].p).toFixed(2))}</span></div>`).join('')}
-   <div class="foot"><p>Đưa danh sách này cho nhân viên khi gọi món. Chưa gồm món thêm và thuế.</p><button class="btn ghost" type="button" id="clear">Xóa hết</button></div>`;
+  $('#sum').innerHTML=`${count} item${count>1?'s':''}<b>${money(+total.toFixed(2))}</b>`;
+  $('#panel').innerHTML=`<h3>Your selection</h3>${ids.map(id=>`<div class="li"><span class="n">${esc(ALL[id].name)}${ALL[id].vi?`<small>${esc(ALL[id].vi)}</small>`:''}</span><span class="q"><button type="button" data-dec="${id}" aria-label="Remove one">−</button><b>${cart[id]}</b><button type="button" data-add="${id}" aria-label="Add one">+</button></span><span class="price">${money(+(cart[id]*ALL[id].p).toFixed(2))}</span></div>`).join('')}
+   <div class="foot"><p>Show this list to our staff when ordering. Add-ons and tax not included.</p><button class="btn ghost" type="button" id="clear">Clear all</button></div>`;
   document.querySelectorAll('[data-add]').forEach(b=>{if(b.closest('.panel'))return;const n=cart[b.dataset.add];b.classList.toggle('in',!!n);b.textContent=(b.dataset.lbl?b.dataset.lbl+' ':'')+(n?'×'+n:'+')});
   if(!count)$('#panel').hidden=true;
-  $('#toggle').textContent=$('#panel').hidden?'Xem món đã chọn':'Thu gọn';
+  $('#toggle').textContent=$('#panel').hidden?'View selection':'Collapse';
 }
 document.addEventListener('click',e=>{
   const a=e.target.closest('[data-add]'),d=e.target.closest('[data-dec]'),im=e.target.closest('[data-img]');
